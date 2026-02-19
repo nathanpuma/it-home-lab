@@ -19,11 +19,11 @@ Provisioned a Windows Server 2022 environment and promoted the server to a prima
 <img width="771" height="605" alt="rolesandservers" src="https://github.com/user-attachments/assets/ef8b7776-a4b2-407c-9135-a5d0c56edd18" />
 
 ### 2. Identity Management & User Lifecycles
-Configured Active Directory to manage user lifecycles and structured the domain using Organizational Units (OUs). Created an `IT Department` OU to logically group users (e.g., Jane Doe) and simulate enterprise-level onboarding and access control.
+Configured Active Directory to manage user lifecycles and structured the domain using Organizational Units (OUs). Created an `IT Department` OU to logically group users (e.g., Jane Doe).
 
 <img width="883" height="617" alt="ADUC" src="https://github.com/user-attachments/assets/479ebc67-6e0d-4b47-a631-328bc5a7d48e" />
 
 ### 3. Security & Group Policy Objects (GPO)
-Enforced network security and endpoint standardization by configuring Group Policy Objects (GPOs). Deployed a `Disable Control Panel` policy specifically linked to the `IT Department` OU. This restricts standard user access to critical system settings, mitigating accidental misconfigurations and demonstrating proactive endpoint management.
+Enforced network security and endpoint standardization by configuring Group Policy Objects (GPOs). Deployed a `Disable Control Panel` policy specifically linked to the `IT Department` OU. This restricts standard user access to critical system settings, mitigating incidents that could potentially happen due to misinputs.
 
 <img width="965" height="668" alt="gpo" src="https://github.com/user-attachments/assets/6a5cc781-33f8-4701-87be-789dc485b428" />
