@@ -1,4 +1,4 @@
-# Enterprise IT Infrastructure Home Lab
+#  IT Home Lab
 
 ## Objective
 Deployed a Windows Server virtual machine via VirtualBox, establishing a local domain controller to simulate a corporate IT infrastructure. This lab was built to gain practical, hands-on experience with systems administration, managing user lifecycles, and enforcing network security protocols.
